@@ -1,0 +1,361 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:27.44,0:01:30.90,Default,,0,0,0,,{\i1}Don't be, be, be afraid{\i0}
+Dialogue: 0,0:01:31.40,0:01:35.45,Default,,0,0,0,,{\i1}Don't be, be, be, be, be afraid {\i0}
+Dialogue: 0,0:01:35.53,0:01:41.04,Default,,0,0,0,,BAKI-DOU: THE INVINCIBLE SAMURAI
+Dialogue: 0,0:01:41.12,0:01:43.04,Default,,0,0,0,,KARATE-DO\NSHINSHINKAI HEADQUARTERS
+Dialogue: 0,0:02:03.10,0:02:04.10,Default,,0,0,0,,8
+Dialogue: 0,0:02:11.19,0:02:14.74,Default,,0,0,0,,I almost took out Goku Shibukawa himself.
+Dialogue: 0,0:02:14.82,0:02:18.20,Default,,0,0,0,,I thought for sure I had you\Nwith that second foot-blade kick.
+Dialogue: 0,0:02:18.28,0:02:19.87,Default,,0,0,0,,Looks like I missed you though.
+Dialogue: 0,0:02:21.33,0:02:24.04,Default,,0,0,0,,Well, that gave me a start.
+Dialogue: 0,0:02:24.12,0:02:26.87,Default,,0,0,0,,You almost took my head clean off\Nwith that last kick.
+Dialogue: 0,0:02:28.71,0:02:31.38,Default,,0,0,0,,One arm, but still strong. You're unique.
+Dialogue: 0,0:02:31.46,0:02:35.01,Default,,0,0,0,,I believe that your training\Nmay be nearing its completion.
+Dialogue: 0,0:02:35.09,0:02:36.05,Default,,0,0,0,,Impressive.
+Dialogue: 0,0:02:36.14,0:02:38.18,Default,,0,0,0,,Oh, come on. Enough with that.
+Dialogue: 0,0:02:38.26,0:02:40.55,Default,,0,0,0,,'Cause I'm aware you let me graze you.
+Dialogue: 0,0:02:43.43,0:02:45.56,Default,,0,0,0,,- Intensive training?\N- Yes.
+Dialogue: 0,0:02:46.35,0:02:48.56,Default,,0,0,0,,Since the time of the father-son fight.
+Dialogue: 0,0:02:49.06,0:02:51.31,Default,,0,0,0,,I just can't seem to shake\Nthis unease I feel.
+Dialogue: 0,0:02:51.94,0:02:55.32,Default,,0,0,0,,{\i1}Unless I'm training hard,{\i0}\N{\i1}something feels off.{\i0}
+Dialogue: 0,0:02:58.03,0:02:59.66,Default,,0,0,0,,You've been feeling it too.
+Dialogue: 0,0:03:00.83,0:03:02.75,Default,,0,0,0,,What do you mean, "too"?
+Dialogue: 0,0:03:02.83,0:03:04.58,Default,,0,0,0,,Ah, everybody's feeling it.
+Dialogue: 0,0:03:04.66,0:03:05.83,Default,,0,0,0,,Everyone?
+Dialogue: 0,0:03:05.92,0:03:08.17,Default,,0,0,0,,{\i1}Your father, Doppo, for instance.{\i0}
+Dialogue: 0,0:03:08.25,0:03:10.50,Default,,0,0,0,,{\i1}I hear he's started waterfall training,{\i0}
+Dialogue: 0,0:03:10.59,0:03:12.84,Default,,0,0,0,,{\i1}and he's not exactly a young man anymore.{\i0}
+Dialogue: 0,0:03:12.92,0:03:14.59,Default,,0,0,0,,{\i1}You're well-informed, aren't you?{\i0}
+Dialogue: 0,0:03:15.17,0:03:18.30,Default,,0,0,0,,- {\i1}As for Motobe{\i0}…\N- {\i1}Izo Motobe's training too?{\i0}
+Dialogue: 0,0:03:18.39,0:03:20.10,Default,,0,0,0,,{\i1}Yes, deep in the mountains.{\i0}
+Dialogue: 0,0:03:20.18,0:03:23.23,Default,,0,0,0,,And Kosho Shinogi's been going at it, too,
+Dialogue: 0,0:03:23.31,0:03:26.86,Default,,0,0,0,,{\i1}tearing through sandbags{\i0}\N{\i1}day in and day out.{\i0}
+Dialogue: 0,0:03:26.94,0:03:30.86,Default,,0,0,0,,{\i1}Rumor has it he's been spending{\i0}\N{\i1}quite a bit on duct tape to repair them.{\i0}
+Dialogue: 0,0:03:30.94,0:03:33.36,Default,,0,0,0,,{\i1}And as for his older brother, Kureha,{\i0}
+Dialogue: 0,0:03:33.44,0:03:36.36,Default,,0,0,0,,{\i1}he's been neglecting his real job{\i0}\N{\i1}to train.{\i0}
+Dialogue: 0,0:03:36.45,0:03:40.12,Default,,0,0,0,,{\i1}Jack has been relying{\i0}\N{\i1}more and more on medication.{\i0}
+Dialogue: 0,0:03:40.20,0:03:43.79,Default,,0,0,0,,{\i1}Retsu Kaio's in America,{\i0}\N{\i1}so I'm not sure about him.{\i0}
+Dialogue: 0,0:03:43.87,0:03:45.37,Default,,0,0,0,,{\i1}And Mr. Oliva?{\i0}
+Dialogue: 0,0:03:45.45,0:03:48.37,Default,,0,0,0,,{\i1}According to the recruits{\i0}\N{\i1}at the Metro Police Department,{\i0}
+Dialogue: 0,0:03:48.46,0:03:51.38,Default,,0,0,0,,{\i1}Oliva's pumping{\i0}\N{\i1}all the iron he can in prison.{\i0}
+Dialogue: 0,0:03:52.13,0:03:53.80,Default,,0,0,0,,{\i1}But as far as I know,{\i0}
+Dialogue: 0,0:03:53.88,0:03:57.13,Default,,0,0,0,,{\i1}the only one who hasn't changed at all{\i0}\N{\i1}is Kaoru Hanayama.{\i0}
+Dialogue: 0,0:03:57.76,0:04:00.43,Default,,0,0,0,,And what about you, Shibukawa-sensei?
+Dialogue: 0,0:04:00.51,0:04:02.55,Default,,0,0,0,,Katsumi, listen.
+Dialogue: 0,0:04:02.64,0:04:04.14,Default,,0,0,0,,I'm sure you're aware of this,
+Dialogue: 0,0:04:04.22,0:04:09.52,Default,,0,0,0,,but when one practices martial arts\Nfor years, other powers grow as well.
+Dialogue: 0,0:04:10.02,0:04:12.15,Default,,0,0,0,,There are some who develop intuition.
+Dialogue: 0,0:04:12.23,0:04:15.90,Default,,0,0,0,,That is, they can predict\Nwhen danger might be approaching.
+Dialogue: 0,0:04:16.69,0:04:17.86,Default,,0,0,0,,I understand.
+Dialogue: 0,0:04:18.45,0:04:19.66,Default,,0,0,0,,Katsumi,
+Dialogue: 0,0:04:20.24,0:04:23.16,Default,,0,0,0,,I think you and I are having\Na premonition.
+Dialogue: 0,0:04:23.24,0:04:24.57,Default,,0,0,0,,Yes, we are.
+Dialogue: 0,0:04:38.76,0:04:41.14,Default,,0,0,0,,I don't really see the appeal\Nto this process.
+Dialogue: 0,0:04:41.22,0:04:45.14,Default,,0,0,0,,It's straightforward, Noble Elder.\NHuman reproduction before our very eyes.
+Dialogue: 0,0:04:45.22,0:04:47.93,Default,,0,0,0,,But this is such an artificial way\Nof doing it.
+Dialogue: 0,0:04:48.02,0:04:49.19,Default,,0,0,0,,It's beautiful.
+Dialogue: 0,0:04:49.27,0:04:51.98,Default,,0,0,0,,We're witnessing the wonder\Nof reproduction itself.
+Dialogue: 0,0:04:52.06,0:04:53.44,Default,,0,0,0,,That much I can agree on.
+Dialogue: 0,0:04:53.52,0:04:56.44,Default,,0,0,0,,I'll bring it up on the monitor\Nfor a better look.
+Dialogue: 0,0:04:56.53,0:04:57.99,Default,,0,0,0,,What is this?
+Dialogue: 0,0:04:58.07,0:05:00.57,Default,,0,0,0,,It's a healthy, unfertilized egg.
+Dialogue: 0,0:05:00.65,0:05:02.74,Default,,0,0,0,,The nucleus will be removed from within
+Dialogue: 0,0:05:02.82,0:05:05.95,Default,,0,0,0,,so that a donor nucleus\Ncan be transplanted instead.
+Dialogue: 0,0:05:06.04,0:05:08.71,Default,,0,0,0,,So then, that nucleus would be from--
+Dialogue: 0,0:05:08.79,0:05:11.84,Default,,0,0,0,,Oh, yes. Harvested from Musashi Miyamoto.
+Dialogue: 0,0:05:11.92,0:05:15.34,Default,,0,0,0,,Then let's hope that this experiment\Nwill work out as it should.
+Dialogue: 0,0:05:15.42,0:05:17.30,Default,,0,0,0,,There's no need to rely on hope.
+Dialogue: 0,0:05:17.80,0:05:20.97,Default,,0,0,0,,Dr. Honer's skill in transplants\Nis the best in the world.
+Dialogue: 0,0:05:21.55,0:05:23.51,Default,,0,0,0,,In as few as 28 days,
+Dialogue: 0,0:05:23.59,0:05:26.72,Default,,0,0,0,,we'll be able to see\NMiyamoto Musashi's fetus for ourselves.
+Dialogue: 0,0:05:26.81,0:05:29.69,Default,,0,0,0,,{\an8}It… it'll only take 28 days?
+Dialogue: 0,0:05:29.77,0:05:31.98,Default,,0,0,0,,{\an8}That soon?\NI didn't think it'd be that quick.
+Dialogue: 0,0:05:32.06,0:05:34.73,Default,,0,0,0,,We have the best technology in the world.
+Dialogue: 0,0:05:34.81,0:05:38.06,Default,,0,0,0,,No other facility even comes close\Nto the standard we're hitting.
+Dialogue: 0,0:05:38.57,0:05:40.99,Default,,0,0,0,,Our team will not tolerate\Na single mistake.
+Dialogue: 0,0:05:41.07,0:05:44.99,Default,,0,0,0,,This lab cost eight times more to build\Nthan your typical facility.
+Dialogue: 0,0:05:45.07,0:05:48.24,Default,,0,0,0,,It is the most advanced\Ncloning laboratory in the world.
+Dialogue: 0,0:05:48.95,0:05:50.45,Default,,0,0,0,,Oh, it's starting.
+Dialogue: 0,0:05:51.08,0:05:52.58,Default,,0,0,0,,What is that thing?
+Dialogue: 0,0:05:52.66,0:05:53.87,Default,,0,0,0,,A glass tube.
+Dialogue: 0,0:05:53.96,0:05:57.13,Default,,0,0,0,,One with a diameter\Nof only 100 micrometers.
+Dialogue: 0,0:05:57.21,0:05:59.96,Default,,0,0,0,,The nucleus is now being extracted\Nfrom the egg.
+Dialogue: 0,0:06:00.46,0:06:01.96,Default,,0,0,0,,Oh, that was fast.
+Dialogue: 0,0:06:02.05,0:06:04.05,Default,,0,0,0,,Excellent work, Dr. Honer.
+Dialogue: 0,0:06:04.13,0:06:05.47,Default,,0,0,0,,He's finished, right?
+Dialogue: 0,0:06:05.55,0:06:08.89,Default,,0,0,0,,Correct, sir.\NThe nucleus extraction is complete.
+Dialogue: 0,0:06:08.97,0:06:10.51,Default,,0,0,0,,Oh, what now?
+Dialogue: 0,0:06:10.60,0:06:12.89,Default,,0,0,0,,That tool is a needle pipette.
+Dialogue: 0,0:06:12.98,0:06:15.53,Default,,0,0,0,,It's one-hundredth the thickness\Nof human hair
+Dialogue: 0,0:06:15.60,0:06:17.64,Default,,0,0,0,,and is used to inject the new nucleus.
+Dialogue: 0,0:06:17.73,0:06:18.73,Default,,0,0,0,,Here he goes.
+Dialogue: 0,0:06:24.57,0:06:28.07,Default,,0,0,0,,There it is! The nucleus!
+Dialogue: 0,0:06:28.16,0:06:32.79,Default,,0,0,0,,That's the nucleus of Musashi Miyamoto,\Nextracted directly from his cells!
+Dialogue: 0,0:06:34.21,0:06:36.13,Default,,0,0,0,,Fertilization complete.
+Dialogue: 0,0:06:38.21,0:06:40.46,Default,,0,0,0,,{\i1}There it is again.{\i0}
+Dialogue: 0,0:06:40.55,0:06:43.05,Default,,0,0,0,,{\i1}It's not this guy though. I can tell.{\i0}
+Dialogue: 0,0:06:44.22,0:06:46.39,Default,,0,0,0,,{\i1}The heartbeat I keep hearing{\i0}\N{\i1}isn't this normal.{\i0}
+Dialogue: 0,0:06:57.31,0:06:59.02,Default,,0,0,0,,{\i1}I know what I saw.{\i0}
+Dialogue: 0,0:06:59.11,0:07:00.45,Default,,0,0,0,,{\i1}Baki was… {\i0}
+Dialogue: 0,0:07:00.52,0:07:02.90,Default,,0,0,0,,{\i1}He was trying to stifle a… a yawn!{\i0}
+Dialogue: 0,0:07:03.49,0:07:05.66,Default,,0,0,0,,{\i1}Just a little longer, Baki.{\i0}
+Dialogue: 0,0:07:06.24,0:07:08.16,Default,,0,0,0,,{\i1}Just ten more months.{\i0}
+Dialogue: 0,0:07:08.24,0:07:11.16,Default,,0,0,0,,{\i1}You won't have to yawn anymore.{\i0}
+Dialogue: 0,0:07:11.79,0:07:14.88,Default,,0,0,0,,{\i1}Humanity was born{\i0}\N{\i1}two billion years after the dawn of life,{\i0}
+Dialogue: 0,0:07:14.96,0:07:16.55,Default,,0,0,0,,{\i1}but progressed quickly.{\i0}
+Dialogue: 0,0:07:16.62,0:07:19.42,Default,,0,0,0,,{\i1}That pace of growth is present in the lab,{\i0}\N{\i1}even now.{\i0}
+Dialogue: 0,0:07:20.42,0:07:23.92,Default,,0,0,0,,{\i1}Musashi is now 11 months and ten days old.{\i0}
+Dialogue: 0,0:07:24.88,0:07:29.22,Default,,0,0,0,,{\i1}Doing cross pull-ups consumes{\i0}\N{\i1}more energy than sprinting at full speed.{\i0}
+Dialogue: 0,0:07:29.72,0:07:32.43,Default,,0,0,0,,{\i1}But even though it does,{\i0}\N{\i1}I just can't help but{\i0}…
+Dialogue: 0,0:07:40.86,0:07:42.20,Default,,0,0,0,,{\i1}Something's off.{\i0}
+Dialogue: 0,0:07:43.28,0:07:45.82,Default,,0,0,0,,{\i1}I maxed out on the bench press yesterday.{\i0}
+Dialogue: 0,0:07:45.90,0:07:48.82,Default,,0,0,0,,{\i1}And ran a 100-meter dash{\i0}\N{\i1}the day before that.{\i0}
+Dialogue: 0,0:07:49.45,0:07:52.83,Default,,0,0,0,,{\i1}But even when I finished lifting,{\i0}\N{\i1}or crossed the finish line,{\i0}
+Dialogue: 0,0:07:52.91,0:07:54.79,Default,,0,0,0,,{\i1}I was yawning.{\i0}
+Dialogue: 0,0:07:58.12,0:08:00.00,Default,,0,0,0,,{\i1}It's medically impossible.{\i0}
+Dialogue: 0,0:08:00.54,0:08:02.71,Default,,0,0,0,,{\i1}Why do things feel so pointless?{\i0}
+Dialogue: 0,0:08:03.59,0:08:05.63,Default,,0,0,0,,{\i1}What's making me feel this bored?{\i0}
+Dialogue: 0,0:08:13.60,0:08:14.98,Default,,0,0,0,,{\i1}I still don't know.{\i0}
+Dialogue: 0,0:08:15.06,0:08:17.10,Default,,0,0,0,,{\i1}Is this training helping me,{\i0}
+Dialogue: 0,0:08:17.18,0:08:18.81,Default,,0,0,0,,{\i1}or is it hindering me?{\i0}
+Dialogue: 0,0:08:18.89,0:08:21.48,Default,,0,0,0,,{\i1}What can this frigid pressure teach me?{\i0}
+Dialogue: 0,0:08:27.57,0:08:31.49,Default,,0,0,0,,{\i1}I need to extend my height{\i0}\N{\i1}even further than where I am at now.{\i0}
+Dialogue: 0,0:08:32.07,0:08:35.24,Default,,0,0,0,,{\i1}I want to stand taller.{\i0}\N{\i1}I want the reach of longer limbs.{\i0}
+Dialogue: 0,0:08:35.33,0:08:38.63,Default,,0,0,0,,{\i1}There was a max height I can hit{\i0}\N{\i1}without losing athletic ability.{\i0}
+Dialogue: 0,0:08:38.71,0:08:41.76,Default,,0,0,0,,{\i1}One calculated{\i0}\N{\i1}from the length of my torso.{\i0}
+Dialogue: 0,0:08:41.83,0:08:45.25,Default,,0,0,0,,{\i1}Extending my bones{\i0}\N{\i1}by another 12 inches or so{\i0}
+Dialogue: 0,0:08:45.34,0:08:48.51,Default,,0,0,0,,{\i1}will allow me to hit{\i0}\N{\i1}my target height of eight feet.{\i0}
+Dialogue: 0,0:08:49.09,0:08:50.80,Default,,0,0,0,,{\i1}I can look down on them then.{\i0}
+Dialogue: 0,0:08:50.88,0:08:53.76,Default,,0,0,0,,{\i1}I'll be able to look down{\i0}\N{\i1}on all my enemies.{\i0}
+Dialogue: 0,0:08:55.51,0:08:58.26,Default,,0,0,0,,{\i1}This is my second{\i0}\N{\i1}bone-lengthening surgery.{\i0}
+Dialogue: 0,0:08:58.35,0:09:01.27,Default,,0,0,0,,{\i1}The pain that comes{\i0}\N{\i1}from the pressure is manageable.{\i0}
+Dialogue: 0,0:09:01.35,0:09:05.27,Default,,0,0,0,,{\i1}But still, I don't get it.{\i0}\N{\i1}I'm enduring excruciating pain.{\i0}
+Dialogue: 0,0:09:05.36,0:09:10.91,Default,,0,0,0,,{\i1}And yet, I can't stop yawning.{\i0}\N{\i1}One after another, they just keep coming.{\i0}
+Dialogue: 0,0:09:13.41,0:09:15.41,Default,,0,0,0,,Birthing preparations are complete.
+Dialogue: 0,0:09:15.49,0:09:17.41,Default,,0,0,0,,Pulse is good.
+Dialogue: 0,0:09:17.49,0:09:19.58,Default,,0,0,0,,Temperature of amniotic fluid is good.
+Dialogue: 0,0:09:19.66,0:09:22.08,Default,,0,0,0,,Body temperature, 98 degrees. Normal.
+Dialogue: 0,0:09:22.17,0:09:26.01,Default,,0,0,0,,11 months, 10 days, 9 hours,\Nand 41 minutes since fertilization.
+Dialogue: 0,0:09:26.09,0:09:30.30,Default,,0,0,0,,Estimated age, 32 years, 6 months old.\NAll values are normal.
+Dialogue: 0,0:09:34.64,0:09:35.68,Default,,0,0,0,,Engage!
+Dialogue: 0,0:10:01.83,0:10:03.29,Default,,0,0,0,,Look at that.
+Dialogue: 0,0:10:03.37,0:10:05.12,Default,,0,0,0,,Aside from being abnormally large,
+Dialogue: 0,0:10:05.21,0:10:07.46,Default,,0,0,0,,his hands look like\Nthey could be anyone's.
+Dialogue: 0,0:10:08.50,0:10:09.96,Default,,0,0,0,,But I have no doubt.
+Dialogue: 0,0:10:12.67,0:10:15.72,Default,,0,0,0,,This really is… {\i1}the {\i0}Musashi Miyamoto.
+Dialogue: 0,0:10:16.35,0:10:19.02,Default,,0,0,0,,The unbeatable warrior,\Nunmatched under heaven,
+Dialogue: 0,0:10:19.10,0:10:21.06,Default,,0,0,0,,Musashi Miyamoto himself.
+Dialogue: 0,0:10:21.56,0:10:22.90,Default,,0,0,0,,Yes, you're right.
+Dialogue: 0,0:10:22.98,0:10:26.15,Default,,0,0,0,,In fact, I can see his formidable strength\Nwith just a glance.
+Dialogue: 0,0:10:26.23,0:10:29.65,Default,,0,0,0,,The real deal. There's no doubt about it.
+Dialogue: 0,0:10:29.73,0:10:31.65,Default,,0,0,0,,The word "strongest" was made for him,
+Dialogue: 0,0:10:31.74,0:10:34.66,Default,,0,0,0,,the greatest warrior\Nwho ever walked the Earth.
+Dialogue: 0,0:10:45.50,0:10:49.17,Default,,0,0,0,,{\an8}Hey, boss. You've been yawning a lot\Nsince we got here.
+Dialogue: 0,0:10:50.17,0:10:53.42,Default,,0,0,0,,How many times you think it's been\Nsince we sat down, huh?
+Dialogue: 0,0:10:53.51,0:10:57.10,Default,,0,0,0,,I think it's been a lot,\N'cause I just about lost count.
+Dialogue: 0,0:10:59.85,0:11:03.19,Default,,0,0,0,,{\an8}So if I'm really boring you that much,\NI might as well disappear!
+Dialogue: 0,0:11:06.31,0:11:08.44,Default,,0,0,0,,It started two days ago.
+Dialogue: 0,0:11:09.27,0:11:11.44,Default,,0,0,0,,{\i1}Some punk shoved a gun in my face.{\i0}
+Dialogue: 0,0:11:14.03,0:11:16.49,Default,,0,0,0,,Hanayama, eat lead, you bastard!
+Dialogue: 0,0:11:16.57,0:11:19.70,Default,,0,0,0,,{\i1}He was shouting some shit at me real fast.{\i0}
+Dialogue: 0,0:11:25.37,0:11:26.45,Default,,0,0,0,,Don't miss.
+Dialogue: 0,0:11:28.04,0:11:30.71,Default,,0,0,0,,{\an8}'Cause if you do, you're dead.
+Dialogue: 0,0:11:31.42,0:11:34.21,Default,,0,0,0,,{\i1}I moved towards him.{\i0}\N{\i1}I wanted him to feel threatened.{\i0}
+Dialogue: 0,0:11:34.30,0:11:38.47,Default,,0,0,0,,{\i1}But then, I felt a little sorry for him,{\i0}\N{\i1}given the circumstances.{\i0}
+Dialogue: 0,0:11:38.55,0:11:41.05,Default,,0,0,0,,{\i1}But I just couldn't stop myself.{\i0}
+Dialogue: 0,0:11:52.94,0:11:55.36,Default,,0,0,0,,So you're not doing anything wrong.
+Dialogue: 0,0:11:56.15,0:11:58.11,Default,,0,0,0,,It's my bad.
+Dialogue: 0,0:12:03.70,0:12:04.87,Default,,0,0,0,,Drink up.
+Dialogue: 0,0:12:04.95,0:12:06.58,Default,,0,0,0,,So sorry, boss.
+Dialogue: 0,0:12:07.41,0:12:08.62,Default,,0,0,0,,{\i1}This boredom{\i0}…
+Dialogue: 0,0:12:08.71,0:12:10.80,Default,,0,0,0,,I shouldn't have doubted you!
+Dialogue: 0,0:12:10.88,0:12:12.38,Default,,0,0,0,,{\i1}If I were to face him again{\i0}…
+Dialogue: 0,0:12:12.46,0:12:13.92,Default,,0,0,0,,I'm so sorry!
+Dialogue: 0,0:12:14.00,0:12:15.46,Default,,0,0,0,,{\i1}…would that put an end to it?{\i0}
+Dialogue: 0,0:12:15.55,0:12:17.14,Default,,0,0,0,,Please forgive me!
+Dialogue: 0,0:12:21.85,0:12:24.64,Default,,0,0,0,,Well now, look at you talking big.
+Dialogue: 0,0:12:25.72,0:12:28.14,Default,,0,0,0,,You wanna fight the Ogre?
+Dialogue: 0,0:12:28.23,0:12:30.40,Default,,0,0,0,,How nostalgic.
+Dialogue: 0,0:12:30.90,0:12:31.94,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:12:32.02,0:12:33.31,Default,,0,0,0,,What's nostalgic?
+Dialogue: 0,0:12:33.40,0:12:36.40,Default,,0,0,0,,Hearing you say you're itching\Nfor a fight with Yujiro Hanma.
+Dialogue: 0,0:12:36.49,0:12:41.41,Default,,0,0,0,,It's just that I haven't heard anyone\Nspeak so bravely for quite some time now.
+Dialogue: 0,0:12:44.91,0:12:48.12,Default,,0,0,0,,In any case,\NI'm impressed you made such a decision.
+Dialogue: 0,0:12:48.21,0:12:50.34,Default,,0,0,0,,Challenging Yujiro Hanma…
+Dialogue: 0,0:12:50.42,0:12:53.92,Default,,0,0,0,,That's not asking for a match,\NThat's asking to get mauled.
+Dialogue: 0,0:12:58.51,0:13:02.43,Default,,0,0,0,,I've never met\Nanyone willing to challenge that monster.
+Dialogue: 0,0:13:02.51,0:13:03.93,Default,,0,0,0,,So why would you?
+Dialogue: 0,0:13:04.76,0:13:06.93,Default,,0,0,0,,Is your life really all that boring?
+Dialogue: 0,0:13:10.27,0:13:12.73,Default,,0,0,0,,Do you know how long it's been, Hanayama?
+Dialogue: 0,0:13:12.81,0:13:15.77,Default,,0,0,0,,It has been a full five years\Nsince that fateful night
+Dialogue: 0,0:13:15.86,0:13:19.32,Default,,0,0,0,,when you and Yujiro Hanma\Nstarted battling it out at the arcade.
+Dialogue: 0,0:13:19.40,0:13:22.78,Default,,0,0,0,,The fight was quite a brutal one\Nfrom what I heard.
+Dialogue: 0,0:13:22.86,0:13:27.37,Default,,0,0,0,,One so overwhelmingly one-sided,\Nit'd leave most with life-long trauma.
+Dialogue: 0,0:13:27.45,0:13:30.25,Default,,0,0,0,,It left no reason for you\Nto ever face off again.
+Dialogue: 0,0:13:30.33,0:13:32.33,Default,,0,0,0,,A fight that should've ended everything.
+Dialogue: 0,0:13:33.42,0:13:35.88,Default,,0,0,0,,It was downright terrifying.
+Dialogue: 0,0:13:35.96,0:13:38.42,Default,,0,0,0,,The pain you felt that night\Nshould've been enough
+Dialogue: 0,0:13:38.51,0:13:40.10,Default,,0,0,0,,to chill you to the bone.
+Dialogue: 0,0:13:40.17,0:13:42.71,Default,,0,0,0,,But there's an even stronger pain,\Nisn't there?
+Dialogue: 0,0:13:42.80,0:13:44.22,Default,,0,0,0,,You're absolutely right.
+Dialogue: 0,0:13:44.30,0:13:46.97,Default,,0,0,0,,The excruciating\Nyet utterly painless suffering
+Dialogue: 0,0:13:47.06,0:13:48.73,Default,,0,0,0,,of what we call boredom.
+Dialogue: 0,0:13:48.81,0:13:52.48,Default,,0,0,0,,I see. I'm sure\Nthe Ogre can cure you of that pain.
+Dialogue: 0,0:13:52.56,0:13:55.44,Default,,0,0,0,,And I appreciate it, Hanayama.
+Dialogue: 0,0:13:55.52,0:13:59.23,Default,,0,0,0,,Because I've been thinking about\Ncalling the Ogre up to Tokyo myself.
+Dialogue: 0,0:13:59.82,0:14:04.62,Default,,0,0,0,,So, if I mention your name to him,\NI'm sure he'll finally get moving.
+Dialogue: 0,0:14:09.58,0:14:13.13,Default,,0,0,0,,{\i1}His vitals appear normal.{\i0}\N{\i1}No visible issues.{\i0}
+Dialogue: 0,0:14:13.21,0:14:15.96,Default,,0,0,0,,And yet here we are with no answers.
+Dialogue: 0,0:14:16.46,0:14:18.80,Default,,0,0,0,,It's been 81 hours since his birth,
+Dialogue: 0,0:14:19.30,0:14:21.64,Default,,0,0,0,,but we don't know why he hasn't woken up.
+Dialogue: 0,0:14:23.72,0:14:26.89,Default,,0,0,0,,{\i1}Pulse, body temperature, blood pressure{\i0}…
+Dialogue: 0,0:14:26.97,0:14:30.06,Default,,0,0,0,,{\i1}we've been monitoring everything{\i0}\N{\i1}around the clock.{\i0}
+Dialogue: 0,0:14:30.14,0:14:32.35,Default,,0,0,0,,{\i1}All of his readings are within range.{\i0}
+Dialogue: 0,0:14:32.43,0:14:36.89,Default,,0,0,0,,{\i1}Except… there's no sign{\i0}\N{\i1}of brainwaves whatsoever.{\i0}
+Dialogue: 0,0:14:37.73,0:14:39.57,Default,,0,0,0,,Everything went perfectly.
+Dialogue: 0,0:14:39.65,0:14:42.74,Default,,0,0,0,,Or, at least,\Nit went perfectly according to our data.
+Dialogue: 0,0:14:42.82,0:14:44.45,Default,,0,0,0,,He is still asleep.
+Dialogue: 0,0:14:44.53,0:14:47.78,Default,,0,0,0,,I'm afraid the problem we face\Nwon't be solved by data.
+Dialogue: 0,0:14:48.33,0:14:53.29,Default,,0,0,0,,Everyone, I'm feeling helpless and willing\Nto accept any suggestions you might have.
+Dialogue: 0,0:14:53.83,0:14:55.17,Default,,0,0,0,,I'll take anything.8
+Dialogue: 0,0:14:57.96,0:15:00.67,Default,,0,0,0,,Listen, I know this is just hypothetical…
+Dialogue: 0,0:15:01.38,0:15:05.18,Default,,0,0,0,,{\i1}What started as a heated debate{\i0}\N{\i1}quickly grew into an argument.{\i0}
+Dialogue: 0,0:15:05.26,0:15:09.43,Default,,0,0,0,,{\i1}And just when it seemed that every opinion{\i0}\N{\i1}had finally been voiced{\i0}…
+Dialogue: 0,0:15:11.64,0:15:14.43,Default,,0,0,0,,You made the Buddha and left out its soul.
+Dialogue: 0,0:15:14.52,0:15:19.48,Default,,0,0,0,,I'll admit, he's nearly perfect. However,\Nthe most important part is missing.
+Dialogue: 0,0:15:19.56,0:15:22.36,Default,,0,0,0,,You experts will likely scoff\Nat what I have to say,
+Dialogue: 0,0:15:22.44,0:15:26.69,Default,,0,0,0,,but could you spare just a moment\Nto indulge this simple old man?
+Dialogue: 0,0:15:27.28,0:15:32.45,Default,,0,0,0,,You talk about the latest data,\Nor the past data, or the accumulated data.
+Dialogue: 0,0:15:32.54,0:15:35.96,Default,,0,0,0,,It never ends. Data, data, and more data.
+Dialogue: 0,0:15:36.04,0:15:36.96,Default,,0,0,0,,{\an8}But the truth is,
+Dialogue: 0,0:15:37.04,0:15:40.46,Default,,0,0,0,,{\an8}there are things in this world\Nthat cannot be measured through data!
+Dialogue: 0,0:15:41.46,0:15:43.96,Default,,0,0,0,,{\i1}Forgive me{\i0}\N{\i1}for making this somewhat personal.{\i0}
+Dialogue: 0,0:15:44.05,0:15:47.47,Default,,0,0,0,,{\i1}You may not know this,{\i0}\N{\i1}but I have an older sister.{\i0}
+Dialogue: 0,0:15:47.55,0:15:51.22,Default,,0,0,0,,{\i1}She works as a spiritual medium.{\i0}\N{\i1}I know, it sounds awfully fishy.{\i0}
+Dialogue: 0,0:15:51.30,0:15:54.80,Default,,0,0,0,,{\i1}And I'll readily admit,{\i0}\N{\i1}she's pretty out there.{\i0}
+Dialogue: 0,0:15:55.31,0:15:58.98,Default,,0,0,0,,But the truth is, she's no imposter.\NShe's a talented psychic.
+Dialogue: 0,0:15:59.06,0:16:02.11,Default,,0,0,0,,- A psychic? Seriously?\N- I mean…
+Dialogue: 0,0:16:03.94,0:16:05.78,Default,,0,0,0,,Is she a shrine maiden?
+Dialogue: 0,0:16:05.86,0:16:07.61,Default,,0,0,0,,Or a street-side card reader?
+Dialogue: 0,0:16:07.70,0:16:12.12,Default,,0,0,0,,Cut to the chase, Mr. Tokugawa.\NWhat does she have to do with all of this?
+Dialogue: 0,0:16:12.20,0:16:16.12,Default,,0,0,0,,Anyone who calls themselves a psychic\Nor a medium is suspicious,
+Dialogue: 0,0:16:16.20,0:16:19.20,Default,,0,0,0,,and you're entitled to those suspicions.
+Dialogue: 0,0:16:19.71,0:16:22.63,Default,,0,0,0,,But I think your imagination\Nis far too limited.
+Dialogue: 0,0:16:23.21,0:16:26.51,Default,,0,0,0,,She's even more sketchy\Nthan you might presume.
+Dialogue: 0,0:16:26.59,0:16:27.76,Default,,0,0,0,,You fool!
+Dialogue: 0,0:16:27.84,0:16:30.76,Default,,0,0,0,,You're nothing more than a mere commoner.
+Dialogue: 0,0:16:30.84,0:16:34.01,Default,,0,0,0,,How dare you summon\Nthe great Lord Nobunaga?!
+Dialogue: 0,0:16:34.10,0:16:35.69,Default,,0,0,0,,- Wait, what?\N- Do you hear that?
+Dialogue: 0,0:16:35.77,0:16:37.61,Default,,0,0,0,,She says she's Nobunaga Oda.
+Dialogue: 0,0:16:38.10,0:16:40.77,Default,,0,0,0,,Do you want me to slice you open?
+Dialogue: 0,0:16:42.11,0:16:43.28,Default,,0,0,0,,Okay, who's next?
+Dialogue: 0,0:16:43.36,0:16:47.49,Default,,0,0,0,,Hi, there. I heard\Nyou could summon just about anybody.
+Dialogue: 0,0:16:47.57,0:16:48.86,Default,,0,0,0,,Yes, that's right.
+Dialogue: 0,0:16:49.36,0:16:50.65,Default,,0,0,0,,You mean it?
+Dialogue: 0,0:16:51.16,0:16:54.16,Default,,0,0,0,,You think you could summon\Nsomeone like John F. Kennedy?
+Dialogue: 0,0:16:54.24,0:16:55.16,Default,,0,0,0,,Course I can.
+Dialogue: 0,0:16:55.24,0:16:56.37,Default,,0,0,0,,You're kidding me?
+Dialogue: 0,0:16:56.45,0:16:59.16,Default,,0,0,0,,- We doing this or not?\N- Uh… Oh, sure.
+Dialogue: 0,0:17:00.21,0:17:02.17,Default,,0,0,0,,{\i1}With the deepest reverence and respect,{\i0}
+Dialogue: 0,0:17:02.25,0:17:05.00,Default,,0,0,0,,{\i1}I humbly call the soul of John F. Kennedy.{\i0}
+Dialogue: 0,0:17:05.09,0:17:07.68,Default,,0,0,0,,{\i1}I summon thee to come and join us.{\i0}
+Dialogue: 0,0:17:07.76,0:17:11.60,Default,,0,0,0,,{\i1}Thus, I make this request of you,{\i0}\N{\i1}oh, sacred spirit.{\i0}
+Dialogue: 0,0:17:12.30,0:17:14.18,Default,,0,0,0,,- Hi.\N- What?
+Dialogue: 0,0:17:14.76,0:17:16.68,Default,,0,0,0,,Oh, how you doing?
+Dialogue: 0,0:17:16.77,0:17:18.52,Default,,0,0,0,,Well, this is strange.
+Dialogue: 0,0:17:18.60,0:17:21.44,Default,,0,0,0,,It's not often I'm summoned\Nby Japanese young men.
+Dialogue: 0,0:17:24.02,0:17:27.86,Default,,0,0,0,,It seems to me your leadership changes\Nfar too often in this country.
+Dialogue: 0,0:17:27.94,0:17:32.45,Default,,0,0,0,,When people are ignorant about politics,\Nthen politicians can run wild!
+Dialogue: 0,0:17:32.53,0:17:35.95,Default,,0,0,0,,Political apathy can become\Na national moral failing.
+Dialogue: 0,0:17:36.03,0:17:37.45,Default,,0,0,0,,Oh, okay.
+Dialogue: 0,0:17:38.08,0:17:40.83,Default,,0,0,0,,With the right motivation,\Nyou could lead the country someday.
+Dialogue: 0,0:17:40.91,0:17:41.91,Default,,0,0,0,,Oh…
+Dialogue: 0,0:17:44.42,0:17:46.59,Default,,0,0,0,,It's been a real pleasure, friend.
+Dialogue: 0,0:17:47.38,0:17:49.17,Default,,0,0,0,,All right, next.
+Dialogue: 0,0:17:52.01,0:17:53.85,Default,,0,0,0,,You're pretty good at impressions.
+Dialogue: 0,0:17:53.93,0:17:55.93,Default,,0,0,0,,How'd you learn to do it?
+Dialogue: 0,0:17:56.43,0:18:00.06,Default,,0,0,0,,I'm not doing impressions.\NI'm a summoner of spirits.
+Dialogue: 0,0:18:00.14,0:18:01.23,Default,,0,0,0,,It's my calling.
+Dialogue: 0,0:18:01.31,0:18:02.56,Default,,0,0,0,,Fine, then.
+Dialogue: 0,0:18:03.06,0:18:05.98,Default,,0,0,0,,I wanna speak to my father.\NHe died two years ago.
+Dialogue: 0,0:18:06.06,0:18:08.23,Default,,0,0,0,,- Can you summon him?\N- Coming right up.
+Dialogue: 0,0:18:10.32,0:18:15.87,Default,,0,0,0,,{\i1}Far, far away, far beyond what we know,{\i0}\N{\i1}and what we can see with our mortal eyes,{\i0}
+Dialogue: 0,0:18:15.95,0:18:20.12,Default,,0,0,0,,{\i1}I humbly call upon the sacred spirit{\i0}\N{\i1}to visit us here.{\i0}
+Dialogue: 0,0:18:21.58,0:18:22.75,Default,,0,0,0,,Oh!
+Dialogue: 0,0:18:22.83,0:18:24.75,Default,,0,0,0,,- I'm confused.\N- Oh.
+Dialogue: 0,0:18:24.83,0:18:26.54,Default,,0,0,0,,Are you sure he's dead?
+Dialogue: 0,0:18:26.63,0:18:28.26,Default,,0,0,0,,Uh, uh, what? Why?
+Dialogue: 0,0:18:28.34,0:18:32.76,Default,,0,0,0,,I'm coming up with nothing at all!\NNo trace. No hint of his presence.
+Dialogue: 0,0:18:32.84,0:18:35.97,Default,,0,0,0,,Hey, quit messing with me.\NWhat are you talking about?
+Dialogue: 0,0:18:36.05,0:18:39.01,Default,,0,0,0,,I mean, come on.\NI wouldn't lie about something like that!
+Dialogue: 0,0:18:40.35,0:18:41.81,Default,,0,0,0,,Well, that's weird.
+Dialogue: 0,0:18:42.39,0:18:46.64,Default,,0,0,0,,{\i1}Far beyond what we know{\i0}\N{\i1}and what we can see with our mortal eyes{\i0}…
+Dialogue: 0,0:18:50.23,0:18:52.15,Default,,0,0,0,,What now, Takashi?!
+Dialogue: 0,0:18:53.82,0:18:57.82,Default,,0,0,0,,{\i1}Takashi Yasumoto,{\i0}\N{\i1}a 21-year-old college student,{\i0}
+Dialogue: 0,0:18:57.91,0:19:00.66,Default,,0,0,0,,{\i1}would later recount{\i0}\N{\i1}the events of that day.{\i0}
+Dialogue: 0,0:19:01.24,0:19:04.41,Default,,0,0,0,,{\i1}I'll admit,{\i0}\N{\i1}I was startled when she called me by name.{\i0}
+Dialogue: 0,0:19:04.50,0:19:06.42,Default,,0,0,0,,{\i1}But it's a pretty common name.{\i0}
+Dialogue: 0,0:19:06.50,0:19:10.09,Default,,0,0,0,,{\i1}Then she started reprimanding me{\i0}\N{\i1}about the usual shit dads say,{\i0}
+Dialogue: 0,0:19:10.17,0:19:11.92,Default,,0,0,0,,{\i1}like you have to study harder and so on.{\i0}
+Dialogue: 0,0:19:12.01,0:19:15.68,Default,,0,0,0,,{\i1}When she finished, she gave me{\i0}\N{\i1}this smug look, all proud of herself.{\i0}
+Dialogue: 0,0:19:15.76,0:19:18.43,Default,,0,0,0,,{\i1}So that's when I quietly came back with{\i0}…
+Dialogue: 0,0:19:18.93,0:19:20.18,Default,,0,0,0,,You know what's funny?
+Dialogue: 0,0:19:20.93,0:19:23.31,Default,,0,0,0,,My dad's actually alive and well.
+Dialogue: 0,0:19:24.23,0:19:26.36,Default,,0,0,0,,{\i1}Everyone was surprised by that.{\i0}
+Dialogue: 0,0:19:26.90,0:19:30.20,Default,,0,0,0,,{\i1}But her?{\i0}\N{\i1}She didn't look fazed in the slightest.{\i0}
+Dialogue: 0,0:19:30.27,0:19:31.56,Default,,0,0,0,,Who's next?
+Dialogue: 0,0:19:31.65,0:19:34.11,Default,,0,0,0,,{\i1}But things got weird after that.{\i0}
+Dialogue: 0,0:19:34.19,0:19:35.57,Default,,0,0,0,,{\i1}'Cause later that night,{\i0}
+Dialogue: 0,0:19:35.65,0:19:38.03,Default,,0,0,0,,{\i1}I told my dad{\i0}\N{\i1}about what happened with her.{\i0}
+Dialogue: 0,0:19:38.53,0:19:42.08,Default,,0,0,0,,{\i1}And he asked me this…{\i0}\N{\i1}which was really strange.{\i0}
+Dialogue: 0,0:19:42.16,0:19:44.45,Default,,0,0,0,,Around what time\Ndid you say this happened?
+Dialogue: 0,0:19:44.95,0:19:47.33,Default,,0,0,0,,{\i1}When I started going into more detail.{\i0}
+Dialogue: 0,0:19:48.04,0:19:49.58,Default,,0,0,0,,{\i1}he went completely silent.{\i0}
+Dialogue: 0,0:19:49.67,0:19:51.84,Default,,0,0,0,,Takashi, the thing is…
+Dialogue: 0,0:19:52.67,0:19:54.42,Default,,0,0,0,,{\i1}He had collapsed at work,{\i0}
+Dialogue: 0,0:19:54.51,0:19:56.85,Default,,0,0,0,,{\i1}and he told me{\i0}\N{\i1}it happened at that exact time.{\i0}
+Dialogue: 0,0:19:57.59,0:20:02.35,Default,,0,0,0,,{\i1}It only lasted a couple of minutes,{\i0}\N{\i1}but while he was out, he had a dream.{\i0}
+Dialogue: 0,0:20:03.14,0:20:05.23,Default,,0,0,0,,{\i1}In the dream, he was yelling at me,{\i0}
+Dialogue: 0,0:20:05.31,0:20:08.36,Default,,0,0,0,,{\i1}venting his frustrations{\i0}\N{\i1}about my lifestyle.{\i0}
+Dialogue: 0,0:20:08.94,0:20:10.48,Default,,0,0,0,,{\i1}He described the dream in detail,{\i0}
+Dialogue: 0,0:20:10.56,0:20:14.36,Default,,0,0,0,,{\i1}and it was exactly{\i0}\N{\i1}how it went earlier that day.{\i0}
+Dialogue: 0,0:20:14.94,0:20:17.61,Default,,0,0,0,,So, yeah. You probably guessed it by now.
+Dialogue: 0,0:20:18.28,0:20:20.62,Default,,0,0,0,,{\i1}But that lady, she's legit.{\i0}
+Dialogue: 0,0:20:20.70,0:20:23.66,Default,,0,0,0,,{\i1}It doesn't matter{\i0}\N{\i1}if the person is dead or alive.{\i0}
+Dialogue: 0,0:20:23.74,0:20:28.29,Default,,0,0,0,,{\i1}There's not a single spirit{\i0}\N{\i1}that Sabuko Tokugawa cannot channel!{\i0}
+Dialogue: 0,0:20:42.05,0:20:43.97,Default,,0,0,0,,{\i1}This won't be a mere scrap.{\i0}
+Dialogue: 0,0:20:44.47,0:20:48.14,Default,,0,0,0,,This is shaping up to be a battle\Nfor survival, not a simple fight.
+Dialogue: 0,0:20:48.81,0:20:50.31,Default,,0,0,0,,Isn't that right?
+Dialogue: 0,0:20:50.40,0:20:53.53,Default,,0,0,0,,This is not the type of thing\Nyou should do in front of people.
+Dialogue: 0,0:21:16.17,0:21:19.30,Default,,0,0,0,,I'm honored you made the trip.\NBeen a while, hasn't it?
+Dialogue: 0,0:21:28.02,0:21:30.56,Default,,0,0,0,,A fight like this is the stuff of dreams!
+Dialogue: 0,0:21:31.64,0:21:34.56,Default,,0,0,0,,The two of 'em are ready to brawl,\Nand I love it!
+Dialogue: 0,0:21:35.57,0:21:38.07,Default,,0,0,0,,Fight your hearts out and put on a show!
+Dialogue: 0,0:21:43.87,0:21:44.75,Default,,0,0,0,,Hmm…
+Dialogue: 0,0:21:47.16,0:21:49.25,Default,,0,0,0,,Not bad, not bad.
+Dialogue: 0,0:21:49.91,0:21:52.29,Default,,0,0,0,,It's just barely enough. I'm impressed.
+Dialogue: 0,0:21:52.37,0:21:56.00,Default,,0,0,0,,But your team still fell short\Nof meeting the necessary requirements.
+Dialogue: 0,0:21:58.96,0:22:02.17,Default,,0,0,0,,You were close.\NA few minor details were missed.
+Dialogue: 0,0:22:02.26,0:22:07.02,Default,,0,0,0,,Had you adjusted the levels of insulin,\Namino acids, and vitamin PZ by 20%,
+Dialogue: 0,0:22:07.10,0:22:09.02,Default,,0,0,0,,he would've turned out perfect.
+Dialogue: 0,0:22:09.81,0:22:12.52,Default,,0,0,0,,You made the Buddha and left out its soul.
+Dialogue: 0,0:22:13.19,0:22:16.19,Default,,0,0,0,,Mitsunari was right\Nwhen he said that to you.
+Dialogue: 0,0:22:17.15,0:22:20.40,Default,,0,0,0,,In his current condition,\NI'll have him up in minutes.
+Dialogue: 0,0:23:34.27,0:23:35.44,Default,,0,0,0,,{\an8}{\i1}Yeah {\i0}
+Dialogue: 0,0:23:35.52,0:23:38.15,Default,,0,0,0,,{\an8}{\i1}Yeah, yeah{\i0}
+Dialogue: 0,0:23:38.65,0:23:40.78,Default,,0,0,0,,{\an8}{\i1}I'm on the mountaintop, yeah {\i0}
+Dialogue: 0,0:23:41.61,0:23:44.66,Default,,0,0,0,,{\an8}{\i1}Yeah, yeah,{\i0}
+Dialogue: 0,0:23:44.74,0:23:46.83,Default,,0,0,0,,{\an8}{\i1}I'm on the mountaintop, yeah {\i0}
